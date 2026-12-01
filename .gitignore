@@ -1,0 +1,11 @@
+# Zig and Nix build outputs
+.zig-cache/
+zig-out/
+/result
+/result-*
+.direnv/*
+
+# Personal Advent of Code puzzle inputs
+inputs/
+input.txt
+
